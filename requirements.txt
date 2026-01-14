@@ -1,0 +1,1 @@
+boto3 ## The recent version of boto3 is only supported by the lambda function --> The recent version of boto3 has lot of functionality to invoke foundational models from Amazon Bedrock
